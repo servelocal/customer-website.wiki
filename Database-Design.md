@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/d653ae67-c154-44c5-b067-628eb006a438)
+![Initial ERD diagram](https://github.com/user-attachments/assets/2c5fe121-3411-44c7-baed-ce9db36fbfa0)
