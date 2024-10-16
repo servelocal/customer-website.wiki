@@ -1,4 +1,4 @@
-# Welcome to the Activities Services Website Wiki
+# Welcome to the ServeLocal Customer Website Wiki
 
 ## Overview
 This wiki provides comprehensive documentation for the development and management of the Activities Services Website. Our goal is to create a user-friendly platform that showcases various activities available in different cities, helping users discover new experiences and adventures.
