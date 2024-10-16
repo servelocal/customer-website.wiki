@@ -6,14 +6,14 @@ Creating a GitHub wiki to document your development process is a great idea! Her
 ### 2. **Branching Strategy**
    - **Main Branches**:
      - `main` (or `master`): This branch contains the production-ready code.
-     - `develop`: This branch is for the latest development changes that will eventually be merged into `main`.
+     - `dev`: This branch is for the latest development changes that will eventually be merged into `main`.
 
    - **Feature Branches**:
      - Naming convention: `feature/<feature-name>`
-     - Create a new branch from `develop` for each new feature.
+     - Create a new branch from `dev` for each new feature.
      - Example:
        ```bash
-       git checkout develop
+       git checkout dev
        git checkout -b feature/new-user-authentication
        ```
 
@@ -27,7 +27,7 @@ Creating a GitHub wiki to document your development process is a great idea! Her
        ```
 
 ### 3. **Merging Changes**
-   - Merge feature branches into `develop` using pull requests (PRs).
+   - Merge feature branches into `dev` using pull requests (PRs).
    - Ensure all code is reviewed and passes tests before merging.
    - Use the “Squash and merge” strategy for a cleaner commit history.
 
@@ -73,14 +73,14 @@ This document outlines the development process for our project, including branch
 ## Branching Strategy
 - **Main Branches**
   - `main`: Production-ready code.
-  - `develop`: Latest development changes.
+  - `dev`: Latest development changes.
 
 - **Feature Branches**
   - Naming convention: `feature/<feature-name>`
-  - Create a new branch for each feature from `develop`.
+  - Create a new branch for each feature from `dev`.
   
   ```bash
-  git checkout develop
+  git checkout dev
   git checkout -b feature/new-feature
   ```
 
@@ -89,7 +89,7 @@ This document outlines the development process for our project, including branch
   - Create a new branch for urgent fixes from `main`.
 
 ## Merging Changes
-Merge feature branches into `develop` using PRs. Ensure code is reviewed and passes tests before merging.
+Merge feature branches into `dev` using PRs. Ensure code is reviewed and passes tests before merging.
 
 ## Issues Management
 - Use issues for bugs and feature requests.
