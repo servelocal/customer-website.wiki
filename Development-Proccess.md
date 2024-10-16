@@ -1,6 +1,3 @@
-Here’s an example of a GitHub wiki page outlining your development process, using "dev" instead of "develop." You can copy and paste this structure and modify it as needed:
-
-```markdown
 # Development Process
 
 ## Introduction
