@@ -22,6 +22,11 @@ This wiki provides comprehensive documentation for the development and managemen
 ## Getting Started
 For information on how to set up your local development environment, please visit the [Development Process](#development-process) section.
 
+
+## Similar Sites
+
+- DesignMyNight
+
 ## Development Process
 This section outlines the workflow, branching strategy, and guidelines for contributing to the project. [Read more here](#development-process).
 
