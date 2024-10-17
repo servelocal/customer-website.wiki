@@ -25,9 +25,6 @@ For information on how to set up your local development environment, please visi
 ## Development Process
 This section outlines the workflow, branching strategy, and guidelines for contributing to the project. [Read more here](#development-process).
 
-## Branching Strategy
-Learn about our branching strategy, including how to create feature and hotfix branches. [Read more here](#branching-strategy).
-
 ## Issue Management
 Find out how we manage issues, including reporting bugs and feature requests. [Read more here](#issue-management).
 
@@ -38,9 +35,6 @@ Understand our code review process and how to give and receive feedback effectiv
 - **Search Functionality**: Users can search for activities by category, location, or date.
 - **User Reviews**: Users can leave reviews and ratings for activities they've participated in.
 - **Business Listings**: Local businesses can create profiles and list their activities.
-
-## Contributing
-We welcome contributions! Please read our contributing guidelines for more information on how to get involved.
 
 ## License
 This project is licensed under the [MIT License](LICENSE).
