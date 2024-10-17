@@ -25,7 +25,7 @@ For information on how to set up your local development environment, please visi
 
 ## Similar Sites
 
-- [DesignMyNight](https://google.com)
+- [DesignMyNight](https://www.designmynight.com/uk/search-results#!?type=venue&area=60e56c4f37378867442ca6ba)
 
 ## Development Process
 This section outlines the workflow, branching strategy, and guidelines for contributing to the project. [Read more here](#development-process).
